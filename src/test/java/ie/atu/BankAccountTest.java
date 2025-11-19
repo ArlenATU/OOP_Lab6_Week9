@@ -28,6 +28,15 @@ public class BankAccountTest {
         assertEquals("Balance must be greater than 0", ex.getMessage());
     }
 
+    @Test
+    void deposit() {
+        assertEquals(account.getBalance() + 100, account.deposit(100), "Deposit should return the new balance equal to deposit");
+    }
+
+
+
+
+
 
 
 
